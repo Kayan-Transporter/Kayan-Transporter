@@ -402,7 +402,7 @@
     </tr>
     <tr>
       <td align="center">👻 Snapchat</td>
-      <td align="center"><a href="https://www.snapchat.com/@kayantransport">Kayan Transporter Snapchat</a></td>
+      <td align="center"><a href="[https://www.snapchat.com/@kayantransport](https://www.snapchat.com/add/basma_a9806?share_id=2l4fW83ZO2w&locale=en-US)">Kayan Transporter Snapchat</a></td>
     </tr>
     <tr>
       <td align="center">🎥 YouTube</td>
