@@ -321,6 +321,8 @@
       <td align="center"><b>Asmaa Abdelmohsen Mohamed Mohamed</b></td>
       <td align="center"><b>Week 1: Situation Analysis</b></td>
       <td align="center">Internal analysis, Customer analysis, Competitor analysis, PEST analysis, and SWOT analysis.</td>
+      <td align="center"><b>Week 5: Control</b></td>
+      <td align="center">Defining KPIs &amp; success metrics, Meta Business Suite Analytics, Performance evaluation vs objectives, Future recommendations.</td>
     </tr>
     <tr>
       <td align="center"><b>2</b></td>
@@ -340,12 +342,7 @@
       <td align="center"><b>Week 4: Action &amp; Execution</b></td>
       <td align="center">Action plan &amp; budget allocation, Social media accounts setup, Content execution (Photo, Video &amp; Infographic), and Content publishing.</td>
     </tr>
-    <tr>
-      <td align="center"><b>5</b></td>
-      <td align="center"><b>Ali Eldeen Magdi Ali Kotb</b></td>
-      <td align="center"><b>Week 5: Control</b></td>
-      <td align="center">Defining KPIs &amp; success metrics, Meta Business Suite Analytics, Performance evaluation vs objectives, Future recommendations.</td>
-    </tr>
+    
   </tbody>
 </table>
 
