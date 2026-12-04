@@ -300,51 +300,18 @@
 - [ ] تقديم التوصيات النهائية لتحسين الأداء وتطوير الخطط والمستهدفات القادمة.
 
 ---
-<div dir="ltr" align="left">
+<h2 align="center">🧩 Roles & Responsibilities</h2>
 
-## 👥 Roles & Responsibilities
+<div dir="rtl" align="center">
 
-<div align="center">
+| Member | Responsibilities |
+|:---:|:---:|
+| **Asmaa Abdelmohsen Mohamed Mohamed** (Team Leader) | • كتابة جزء التحليل<br>• إعداد وإدارة الحملات الإعلانية على ميتا<br>• كتابة جزء المتابعة والتحكم |
+| **Abdelrhman Ahmed Elsayed Abdelmaksoud** | • كتابة جزء خطة العمل والتنفيذ<br>• إنتاج الفيديوهات بالذكاء الاصطناعي<br>• إنتاج الانفوجرافيك<br>• تصميم ورفع كاروسيل لينكدان B2B للمدارس |
+| **Basma Ali Abbas Hussein** | • كتابة جزء التكتيكات<br>• إنتاج الفيديوهات بالذكاء الاصطناعي وبناء الموقع الإلكتروني<br>• تصميم استبيان رضا العملاء (Social Proof)<br>• رفع المحتوى على فيسبوك وسناب شات |
+| **Esraa Amr Mohamed Waheeb** | • رفع المحتوى على انستجرام وتيك توك<br>• كتابة جزء الأهداف والاستراتيجية<br>• إنتاج الصوتيات بالذكاء الاصطناعي وكتابة الاسكريبت<br>• كتابة الكابشن وبوستات السوشيال ميديا<br>• رفع المحتوى على يوتيوب |
 
-<table align="center">
-  <thead>
-    <tr>
-      <th align="center">#</th>
-      <th align="center">Name</th>
-      <th align="center">Assigned Phase / Week</th>
-      <th align="center">Primary Responsibilities &amp; Deliverables</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><b>1</b></td>
-      <td align="center"><b>Asmaa Abdelmohsen Mohamed Mohamed</b></td>
-      <td align="center"><b>Week 1: Situation Analysis</b></td>
-      <td align="center">Internal analysis, Customer analysis, Competitor analysis, PEST analysis, and SWOT analysis.</td>
-      <td align="center"><b>Week 5: Control</b></td>
-      <td align="center">Defining KPIs &amp; success metrics, Meta Business Suite Analytics, Performance evaluation vs objectives, Future recommendations.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>2</b></td>
-      <td align="center"><b>Esraa Amr Mohamed Waheeb</b></td>
-      <td align="center"><b>Week 2: Objectives &amp; Strategy</b></td>
-      <td align="center">SMART objectives (Financial &amp; Marketing), Market segmentation, Target market, Buyer persona, and USP / Competitive advantage.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>3</b></td>
-      <td align="center"><b>Basma Ali Abbas Hussein</b></td>
-      <td align="center"><b>Week 3: Tactics &amp; Content Planning</b></td>
-      <td align="center">Marketing Mix (7Ps), Content calendar, Tone of Voice, POC Captions &amp; Headlines, and STEPPS Model implementation.</td>
-    </tr>
-    <tr>
-      <td align="center"><b>4</b></td>
-      <td align="center"><b>Abdelrhman Ahmed Elsayed Abdelmaksoud</b></td>
-      <td align="center"><b>Week 4: Action &amp; Execution</b></td>
-      <td align="center">Action plan &amp; budget allocation, Social media accounts setup, Content execution (Photo, Video &amp; Infographic), and Content publishing.</td>
-    </tr>
-    
-  </tbody>
-</table>
+</div>
 
 </div>
 
